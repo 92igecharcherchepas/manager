@@ -1,0 +1,15 @@
+{
+  "name": "nova-manager",
+  "version": "1.0.0",
+  "description": "Bot Discord Nova Manager avec système de crédits et gestion des bots achetés.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Nova",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "fs": "0.0.1-security"
+  }
+}
